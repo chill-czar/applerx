@@ -9,14 +9,11 @@ export default function Footer() {
           <div className="flex items-center gap-sm">
             <Image
               alt="AppleRx LLC Logo"
-              className="h-6 w-6 object-contain rounded grayscale opacity-80"
-              src="https://lh3.googleusercontent.com/aida-public/AB6AXuBenJssq8lHxrNWAH0tgF36RtnAysEtfpUE6PBX94TcIWfb8G0YOUE0OLP6cLfbsfEljQAMDd_LKcWeZqzY2FJB14U6RZ4lZhHr5ECG4g2JXSBLKtQVKM0wFenTtMFoBnqgGJgGiPr6UZ0jpSUYLzFrn1pGhfIUErMP2WV21RIBDACTV7bdbPU9PPovbFi7m_e0SQGbf3DAR7VYFFzB5vRjLcS7TVgkj42udLh1MLG82mSSlEyltvAAovwR8Wd0003aJCzUNtpCNDMl"
-              width={24}
-              height={24}
+            className="h-16 w-auto object-contain"
+            src="/applerx-logo.webp"
+            width={256}
+            height={128}
             />
-            <span className="font-headline-md text-headline-md font-bold text-primary">
-              AppleRx LLC
-            </span>
           </div>
           <p className="font-body-md text-body-md text-on-surface-variant mt-sm">
             Expert Tech Repair.

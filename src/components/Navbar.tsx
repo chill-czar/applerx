@@ -22,14 +22,12 @@ export default function Navbar() {
         <Link href="/" className="flex items-center gap-sm">
           <Image
             alt="AppleRx LLC Logo"
-            className="h-8 w-8 object-contain rounded"
-            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBenJssq8lHxrNWAH0tgF36RtnAysEtfpUE6PBX94TcIWfb8G0YOUE0OLP6cLfbsfEljQAMDd_LKcWeZqzY2FJB14U6RZ4lZhHr5ECG4g2JXSBLKtQVKM0wFenTtMFoBnqgGJgGiPr6UZ0jpSUYLzFrn1pGhfIUErMP2WV21RIBDACTV7bdbPU9PPovbFi7m_e0SQGbf3DAR7VYFFzB5vRjLcS7TVgkj42udLh1MLG82mSSlEyltvAAovwR8Wd0003aJCzUNtpCNDMl"
-            width={32}
-            height={32}
+            className="h-20 w-auto object-contain"
+            src="/applerx-logo.webp"
+            width={320}
+            height={160}
+            priority
           />
-          <span className="font-headline-md text-headline-md font-bold text-primary">
-            AppleRx LLC
-          </span>
         </Link>
         <div className="hidden md:flex items-center gap-md">
           <Link className={getLinkClasses("/")} href="/">
